@@ -1,0 +1,36 @@
+{
+  "_resourceType": "script",
+  "id": "53616bbe-6d94-43c5-806e-74f186d4f16a",
+  "name": "Script 2",
+  "description": "",
+  "variables": {},
+  "actors": {},
+  "symbol": "script_2",
+  "script": [
+    {
+      "command": "EVENT_IF_INPUT",
+      "args": {
+        "input": [
+          "a"
+        ],
+        "__collapseElse": true
+      },
+      "children": {
+        "true": [
+          {
+            "command": "EVENT_TEXT_DRAW",
+            "args": {
+              "text": "$06$/4",
+              "x": 1,
+              "y": 1,
+              "location": "background"
+            },
+            "id": "d850e503-74a7-4c5e-bffd-dc98be0770c6"
+          }
+        ],
+        "false": []
+      },
+      "id": "7036f9bf-c8ed-4541-bc6f-4f32bbb2a313"
+    }
+  ]
+}

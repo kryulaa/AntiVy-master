@@ -1,0 +1,151 @@
+{
+  "_resourceType": "variables",
+  "variables": [
+    {
+      "id": "0",
+      "name": "moving",
+      "symbol": "var_moving"
+    },
+    {
+      "id": "1",
+      "name": "dir",
+      "symbol": "var_dir"
+    },
+    {
+      "id": "2",
+      "name": "barSpeed",
+      "symbol": "var_barspeed"
+    },
+    {
+      "id": "3",
+      "name": "posX",
+      "symbol": "var_posx"
+    },
+    {
+      "id": "4",
+      "name": "posY",
+      "symbol": "var_posy"
+    },
+    {
+      "id": "5",
+      "name": "bar",
+      "symbol": "var_bar_0"
+    },
+    {
+      "id": "6",
+      "name": "score",
+      "symbol": "var_score"
+    },
+    {
+      "id": "7",
+      "name": "interact",
+      "symbol": "var_interact"
+    },
+    {
+      "id": "8",
+      "name": "line",
+      "symbol": "var_line"
+    },
+    {
+      "id": "9",
+      "name": "target",
+      "symbol": "var_target"
+    },
+    {
+      "id": "10",
+      "name": "targetmin",
+      "symbol": "var_targetmin"
+    },
+    {
+      "id": "11",
+      "name": "targetmax",
+      "symbol": "var_targetmax"
+    },
+    {
+      "id": "12",
+      "name": "clicked",
+      "symbol": "var_clicked"
+    },
+    {
+      "id": "13",
+      "name": "error",
+      "symbol": "var_error"
+    },
+    {
+      "id": "14",
+      "name": "correct",
+      "symbol": "var_correct"
+    },
+    {
+      "id": "15",
+      "name": "Movement",
+      "symbol": "var_movement"
+    },
+    {
+      "id": "16",
+      "name": "TutorialInteract",
+      "symbol": "var_tutorialinteract"
+    },
+    {
+      "id": "17",
+      "name": "DataSyncTutorial",
+      "symbol": "var_datasynctutorial"
+    },
+    {
+      "id": "18",
+      "name": "Target1",
+      "symbol": "var_target1"
+    },
+    {
+      "id": "19",
+      "name": "Target2",
+      "symbol": "var_target2"
+    },
+    {
+      "id": "20",
+      "name": "Target3",
+      "symbol": "var_target3"
+    },
+    {
+      "id": "21",
+      "name": "Target4",
+      "symbol": "var_target4"
+    },
+    {
+      "id": "23",
+      "name": "CurrentTarget",
+      "symbol": "var_currenttarget"
+    },
+    {
+      "id": "172e3b17-e33a-4c35-9fc0-447d46165101__L0",
+      "name": "Local 0",
+      "symbol": "var_local_0"
+    },
+    {
+      "id": "172e3b17-e33a-4c35-9fc0-447d46165101__L4",
+      "name": "success",
+      "symbol": "var_success"
+    },
+    {
+      "id": "79f842f2-fc1b-4718-a188-3d7eba15c08f__L0",
+      "name": "Local 0",
+      "symbol": "var_local_1"
+    },
+    {
+      "id": "da665eb0-ab5d-47f7-9270-1c728a44554f__L0",
+      "name": "Local 0",
+      "symbol": "var_local_2"
+    },
+    {
+      "id": "22",
+      "name": "Target5",
+      "symbol": "var_target5"
+    },
+    {
+      "id": "24",
+      "name": "Pressed",
+      "symbol": "var_pressed"
+    }
+  ],
+  "constants": []
+}

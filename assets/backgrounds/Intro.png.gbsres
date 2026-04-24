@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "ddf27cad-a1f5-424a-aa2f-80cbfa722ce1",
+  "name": "Intro",
+  "symbol": "bg_intro",
+  "tileColors": "",
+  "filename": "Intro.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

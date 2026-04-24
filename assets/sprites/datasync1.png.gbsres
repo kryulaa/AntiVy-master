@@ -1,0 +1,102 @@
+{
+  "_resourceType": "sprite",
+  "id": "32e953d3-078f-420b-9315-551d02e962ed",
+  "name": "datasync1",
+  "symbol": "sprite_datasync1",
+  "states": [
+    {
+      "id": "683fc3d0-384e-47f3-a69e-b58f60c23ba1",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "56c173eb-1bcd-4e8f-b98a-63a4926b5dad",
+          "frames": [
+            {
+              "id": "f429dc21-eaf0-43b5-badd-415f8cb41593",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4f0144fb-4769-47af-80c3-ca64c5bac14f",
+          "frames": [
+            {
+              "id": "ea79b381-30a7-4c51-a58b-ed323386509d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5a63d7f9-d411-4608-be7c-29df69e6e3a4",
+          "frames": [
+            {
+              "id": "8a0d3745-3f50-4f7d-89e6-d44e8c2daae0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d33d0a55-a88d-42df-8fb2-08bf021c960d",
+          "frames": [
+            {
+              "id": "1ea4f432-c076-49d1-bfff-42e79036b666",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "00fcedb1-d267-4a6f-83ce-0e87e968e986",
+          "frames": [
+            {
+              "id": "64726fee-eab6-42d0-8928-ec86da5ce640",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "884691c3-7dba-4f4d-a1bb-aee1bee4f39f",
+          "frames": [
+            {
+              "id": "e63a49da-28c9-4f00-b3a3-25389dab2a6b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f940be9d-a4e1-4055-9ebd-3dc8f0af9a96",
+          "frames": [
+            {
+              "id": "d54e5547-8046-4966-a11e-7e3ef28d1ace",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "781cd626-7b11-438d-b2d2-d26bde8dbc78",
+          "frames": [
+            {
+              "id": "5c6e3e98-d3c2-4575-959b-321a8560d57c",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "datasync1.png",
+  "width": 160,
+  "height": 160,
+  "checksum": "fa3b06afc95e37a2202bc321b487dd2b2878fcf2"
+}

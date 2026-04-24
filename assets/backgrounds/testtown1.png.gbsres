@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "6926c66b-96f3-423c-82a9-a983b08beb8a",
+  "name": "testtown1",
+  "symbol": "bg_testtown1",
+  "tileColors": "",
+  "filename": "testtown1.png",
+  "width": 80,
+  "height": 36,
+  "imageWidth": 640,
+  "imageHeight": 288,
+  "autoColor": false
+}

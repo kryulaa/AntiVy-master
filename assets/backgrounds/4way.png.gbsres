@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "1acc27da-3355-407e-bbe6-5ed9ab61b675",
+  "name": "4way",
+  "symbol": "bg_4way",
+  "tileColors": "00b2+04!00b5+",
+  "filename": "4way.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": false
+}

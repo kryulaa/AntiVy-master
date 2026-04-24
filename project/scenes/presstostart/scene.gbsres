@@ -1,0 +1,59 @@
+{
+  "_resourceType": "scene",
+  "id": "3d47d94b-d7a3-48ce-8c0c-753b3902e02b",
+  "_index": 8,
+  "name": "PressToStart",
+  "backgroundId": "e5bf4114-12a3-4581-8dff-796983068e7e",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [
+    "default-bg-1"
+  ],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_9",
+  "x": 736,
+  "y": 112,
+  "script": [
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$"
+      },
+      "id": "bbc58e1e-b869-4e46-b6de-c1b938deb75c"
+    },
+    {
+      "command": "EVENT_AWAIT_INPUT",
+      "args": {
+        "input": [
+          "a"
+        ]
+      },
+      "id": "8043eab5-b042-4469-af6e-17a151b011da"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "8d44d2e2-0310-4ea0-ae44-5420862f8b01",
+        "x": {
+          "type": "number",
+          "value": 0
+        },
+        "y": {
+          "type": "number",
+          "value": 0
+        },
+        "direction": "",
+        "fadeSpeed": "2"
+      },
+      "id": "9b3bf6fb-17f9-4ed8-85a7-a5273ea9dc00"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

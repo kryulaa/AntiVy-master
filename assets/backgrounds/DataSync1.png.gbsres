@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "7494bc76-ebaf-4e96-8aab-dd0bfddc2b2f",
+  "name": "DataSync1",
+  "symbol": "bg_datasync1",
+  "tileColors": "0061+04!0027+04!003b+04!004d+04!00f+04!0044+",
+  "filename": "DataSync1.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

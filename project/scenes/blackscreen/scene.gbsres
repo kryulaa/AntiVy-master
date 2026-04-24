@@ -1,0 +1,169 @@
+{
+  "_resourceType": "scene",
+  "id": "8d44d2e2-0310-4ea0-ae44-5420862f8b01",
+  "_index": 9,
+  "name": "BlackScreen",
+  "backgroundId": "8abf3214-b5cd-4817-908c-f6e2c088102b",
+  "tilesetId": "",
+  "width": 20,
+  "height": 18,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [
+    "default-bg-1"
+  ],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 3,
+  "symbol": "scene_10",
+  "x": 912,
+  "y": 112,
+  "script": [
+    {
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$"
+      },
+      "id": "dae4a4ca-215c-42db-adb3-24635ba2c55c"
+    },
+    {
+      "command": "EVENT_WAIT",
+      "args": {
+        "time": {
+          "type": "number",
+          "value": 1.5
+        },
+        "frames": {
+          "type": "number",
+          "value": 1
+        },
+        "__collapse": true
+      },
+      "id": "4ceb873a-a02d-4b18-868c-90ed005e8f10"
+    },
+    {
+      "command": "EVENT_TEXT_DRAW",
+      "args": {
+        "text": "System: \nCyber Defender\nProgram Activated",
+        "x": 1,
+        "y": 1,
+        "location": "background",
+        "__collapse": true
+      },
+      "id": "0759d197-07a0-4bc4-8b47-7fc5ff7c1886"
+    },
+    {
+      "command": "EVENT_WAIT",
+      "args": {
+        "time": {
+          "type": "number",
+          "value": 1.5
+        },
+        "frames": {
+          "type": "number",
+          "value": 1
+        },
+        "__collapse": true
+      },
+      "id": "ebf5d1ca-f96a-49bd-96f2-6c7095294988"
+    },
+    {
+      "command": "EVENT_TEXT_DRAW",
+      "args": {
+        "text": "System: \nProgram Name: Vy",
+        "x": 1,
+        "y": 5,
+        "location": "background",
+        "__collapse": true
+      },
+      "id": "9d8bf110-ab5d-4e46-9882-d314692174d8"
+    },
+    {
+      "command": "EVENT_WAIT",
+      "args": {
+        "time": {
+          "type": "number",
+          "value": 1.5
+        },
+        "frames": {
+          "type": "number",
+          "value": 1
+        },
+        "__collapse": true
+      },
+      "id": "42d07bd2-9212-48ad-9bac-5cb7025a06af"
+    },
+    {
+      "command": "EVENT_TEXT_DRAW",
+      "args": {
+        "text": "System: Running \nInitialization Test",
+        "x": 1,
+        "y": 8,
+        "location": "background",
+        "__collapse": true
+      },
+      "id": "6362cee5-a605-49ca-bab6-38717509fb6d"
+    },
+    {
+      "command": "EVENT_WAIT",
+      "args": {
+        "time": {
+          "type": "number",
+          "value": 2
+        },
+        "frames": {
+          "type": "number",
+          "value": 1
+        },
+        "__collapse": true
+      },
+      "id": "3735d74d-717c-4984-89fc-968d8d72d0c2"
+    },
+    {
+      "command": "EVENT_TEXT_DRAW",
+      "args": {
+        "text": "System: \nPlease complete\ntraining protocols.",
+        "x": 1,
+        "y": 11,
+        "location": "background",
+        "__collapse": true
+      },
+      "id": "5af4a089-8c44-42b6-9036-6c5fa7a383ff"
+    },
+    {
+      "command": "EVENT_WAIT",
+      "args": {
+        "time": {
+          "type": "number",
+          "value": 1
+        },
+        "frames": {
+          "type": "number",
+          "value": 1
+        },
+        "__collapse": true
+      },
+      "id": "576a2f74-45e9-4d42-8436-1a5f2a54980c"
+    },
+    {
+      "command": "EVENT_SWITCH_SCENE",
+      "args": {
+        "sceneId": "c5171200-7ff2-4377-810b-6415c793412a",
+        "x": {
+          "type": "number",
+          "value": 0
+        },
+        "y": {
+          "type": "number",
+          "value": 0
+        },
+        "direction": "",
+        "fadeSpeed": "2"
+      },
+      "id": "cb2397ba-18b0-4a02-88ce-3b10445f8cfb"
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

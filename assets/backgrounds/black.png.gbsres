@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "8abf3214-b5cd-4817-908c-f6e2c088102b",
+  "name": "black",
+  "symbol": "bg_black",
+  "tileColors": "",
+  "filename": "black.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

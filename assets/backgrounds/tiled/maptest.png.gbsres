@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "fdee81c8-3991-4bfb-bb51-ac92e0f7cb35",
+  "name": "tiled/maptest",
+  "symbol": "bg_tiled_maptest",
+  "tileColors": "",
+  "filename": "tiled/maptest.png",
+  "width": 240,
+  "height": 120,
+  "imageWidth": 1920,
+  "imageHeight": 960,
+  "autoColor": false
+}

@@ -1,0 +1,129 @@
+{
+  "_resourceType": "sprite",
+  "id": "3780a8ae-5144-4280-851c-5b443f1a8207",
+  "name": "vignette",
+  "symbol": "sprite_vignette",
+  "states": [
+    {
+      "id": "a5d6aafd-2032-485a-bde1-d90c66859967",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "8bce7fe9-3b89-4385-ad14-c6c2a0d5ae1f",
+          "frames": [
+            {
+              "id": "b2bbad70-5169-45ae-8471-fe5aa37737be",
+              "tiles": [
+                {
+                  "id": "82e6277c-11e4-440e-86ae-961eae43635b",
+                  "x": -3,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 0,
+                  "priority": false
+                },
+                {
+                  "id": "842bf393-11a4-42dd-9959-da21f5fbe02b",
+                  "x": 5,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 0,
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2df163e2-982e-4327-a24c-a8b38811b9f3",
+          "frames": [
+            {
+              "id": "3518a6a9-970b-44d2-ab22-27e75fe2a0e0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "718d3b85-a66a-4d66-be50-1a038a42e0d7",
+          "frames": [
+            {
+              "id": "4eed6d0d-fe9f-45b2-b895-fa2960897cfd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f484a4b5-d89d-488b-8ac7-2b52508e21c0",
+          "frames": [
+            {
+              "id": "6949262c-48ac-49d2-99d9-1ef36bc4fc8e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e1ab7de5-3072-474e-8ded-d6fb0642b353",
+          "frames": [
+            {
+              "id": "a31b672a-18bd-4406-8d2e-cc22d2770aaa",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1fdc7b6a-d723-4e5b-825f-087bd0902cde",
+          "frames": [
+            {
+              "id": "0ff7e6d9-96df-4435-b6cc-0feda9b36d3f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "26a18861-5852-458c-b169-e787da66272a",
+          "frames": [
+            {
+              "id": "aed803af-354a-40c2-a677-83206b864350",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "35cef7ed-2e21-4d86-ad50-cfcc4533ff0f",
+          "frames": [
+            {
+              "id": "b17fceba-76aa-4a16-bd66-2c6b7ada5b24",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasOriginX": -2,
+  "canvasOriginY": 0,
+  "canvasWidth": 160,
+  "canvasHeight": 144,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "vignette.png",
+  "width": 160,
+  "height": 144,
+  "checksum": "fb1c18717184e1e7ca37df03bbebd478823c42e2"
+}

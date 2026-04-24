@@ -1,0 +1,155 @@
+{
+  "_resourceType": "sprite",
+  "id": "00dc6ca8-3543-4f90-92dd-31f420e3ba2c",
+  "name": "spin",
+  "symbol": "sprite_spin",
+  "states": [
+    {
+      "id": "7b6646dc-7c98-4064-9c63-c02ab7cfd6a5",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "6d1ee6f1-4061-43f6-9a46-04fa23ddef17",
+          "frames": [
+            {
+              "id": "e596e6c1-0de1-4023-8ef5-1895939006b1",
+              "tiles": [
+                {
+                  "id": "e3449759-83a5-4bf7-85d5-f512f773225c",
+                  "x": 1,
+                  "y": 16,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 0,
+                  "priority": false
+                },
+                {
+                  "id": "286e224b-4a76-4410-aad7-57e31ce3ede1",
+                  "x": 1,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 16,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 0,
+                  "priority": false
+                },
+                {
+                  "id": "9803171d-a098-4c4f-86b9-379521caef29",
+                  "x": 9,
+                  "y": 16,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 0,
+                  "priority": false
+                },
+                {
+                  "id": "1907ac4a-e60f-4a5d-864e-6c20681929c9",
+                  "x": 9,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 16,
+                  "palette": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "objPalette": "OBP0",
+                  "paletteIndex": 0,
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "07a2fcc4-3156-4f9f-a4e9-cf3e8ceee3c7",
+          "frames": [
+            {
+              "id": "fea4ff71-faf5-40b0-ab7b-3967daa9df05",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "51a9e455-1770-4682-873b-e923d3ab1473",
+          "frames": [
+            {
+              "id": "adeafdd2-af9c-4475-ac73-b3b9d0a46581",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2951b466-5425-433b-a7f2-bbfd6c5175af",
+          "frames": [
+            {
+              "id": "dfba9456-6978-41b8-ab39-7d3c0039333a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c35ce105-9748-4e3e-9073-9de3d3cab3ec",
+          "frames": [
+            {
+              "id": "3c944005-aa27-4ce4-aea4-6084f064b746",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7350dace-7a62-4442-ac13-c3e2939f5f37",
+          "frames": [
+            {
+              "id": "4a3bd144-a43d-4e69-bf7b-3530dd17cd4b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ea47b684-b595-4bd1-8080-fba0b34e79ba",
+          "frames": [
+            {
+              "id": "f1b159cb-66ac-43ca-ae0e-c7469afd47b4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6873fca7-2d89-470c-a049-8cdb18295e22",
+          "frames": [
+            {
+              "id": "b14fa98f-8de0-4cd3-8bba-d95ab94e8cf4",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 4,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": -9,
+  "boundsY": 8,
+  "boundsWidth": 1,
+  "boundsHeight": 1,
+  "animSpeed": 15,
+  "filename": "spin.png",
+  "width": 14,
+  "height": 32,
+  "checksum": "bb22d7284dc2d762b72428fae657dd5a3b0d58bc"
+}

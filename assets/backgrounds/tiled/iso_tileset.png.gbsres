@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "831aa293-8663-4dd2-9213-4e5abf5312aa",
+  "name": "tiled/iso_tileset",
+  "symbol": "bg_tiled_iso_tileset",
+  "tileColors": "",
+  "filename": "tiled/iso_tileset.png",
+  "width": 40,
+  "height": 36,
+  "imageWidth": 320,
+  "imageHeight": 288,
+  "autoColor": false
+}

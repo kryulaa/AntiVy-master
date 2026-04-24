@@ -1,0 +1,102 @@
+{
+  "_resourceType": "sprite",
+  "id": "a139ad23-b7d6-4c9f-9afa-e4a207b675ab",
+  "name": "Arrows",
+  "symbol": "sprite_arrows",
+  "states": [
+    {
+      "id": "55dffdda-3737-499c-9b5b-3d2818d4fbc9",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "31c41ae4-faab-4741-b35b-e3b4e5a0c8d5",
+          "frames": [
+            {
+              "id": "a5915184-fd00-4b65-b8a3-b89ffd4d8bfd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "77383f22-a294-4367-991a-661df7f28cd4",
+          "frames": [
+            {
+              "id": "b76878d3-9793-45eb-ac99-c4bcb6485b87",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ce651301-76e3-499f-94e5-1b5d564a7ff6",
+          "frames": [
+            {
+              "id": "5880a492-42ea-42f9-b4d9-c80a35e8858e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "523302e6-3702-4c8e-8f1e-c719be84758c",
+          "frames": [
+            {
+              "id": "72ad7ea3-b9b0-47d2-a589-f3da8d8b10bf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "70c19928-56f9-4810-a883-e5b70360117e",
+          "frames": [
+            {
+              "id": "654c1d4b-3718-48d1-860f-4d1f228bd914",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "35c4bc4e-bcb9-402b-a118-3470bd08494b",
+          "frames": [
+            {
+              "id": "b94063e4-e351-4935-b8c3-876cf95173ed",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8cf5df80-b432-4616-9c91-37deb35dd2b7",
+          "frames": [
+            {
+              "id": "fe4c437a-1979-4c6c-923c-4d5dfb2cda3c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cfe8dfaa-b3b6-44e0-8523-fdf805268447",
+          "frames": [
+            {
+              "id": "4c891436-9a4f-4afc-bd35-11d5c82afe2b",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 40,
+  "canvasHeight": 40,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "Arrows.png",
+  "width": 137,
+  "height": 36,
+  "checksum": "6c6a6e8ae1b91e9dafe7785515e251740569a41f"
+}

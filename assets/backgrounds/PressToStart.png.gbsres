@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "e5bf4114-12a3-4581-8dff-796983068e7e",
+  "name": "PressToStart",
+  "symbol": "bg_presstostart",
+  "tileColors": "",
+  "filename": "PressToStart.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}
