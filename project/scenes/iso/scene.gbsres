@@ -5,7 +5,7 @@
   "type": "ADVENTURE",
   "name": "iso",
   "symbol": "scene_4",
-  "x": 1280,
+  "x": 1264,
   "y": 112,
   "width": 20,
   "height": 18,
@@ -15,23 +15,14 @@
   "paletteIds": [],
   "spritePaletteIds": [],
   "autoFadeSpeed": 1,
-  "playerSpriteSheetId": "5215aa10-2913-485d-b734-f49ebf7e79bd",
+  "playerSpriteSheetId": "ddab6da2-d1a4-47d4-bf9a-ef751ba3fcc9",
   "script": [
-    {
-      "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
-      "args": {
-        "actorId": "3ef7beee-93fb-4e10-bf98-9efecce575d0",
-        "speed": 3,
-        "__collapse": true
-      },
-      "id": "3ee1be4c-022d-4374-9e0a-61b9ed8e7bc8"
-    },
     {
       "command": "EVENT_ACTOR_SET_ANIMATION_SPEED",
       "args": {
         "actorId": "a22c4fa6-8557-41a1-897d-f0cab895c12e",
         "speed": 3,
-        "__collapse": true
+        "__collapse": false
       },
       "id": "bcc51ff0-8b81-4bb5-8ff3-da4c3c8df8ff"
     },
@@ -980,11 +971,11 @@
               "sceneId": "79f842f2-fc1b-4718-a188-3d7eba15c08f",
               "x": {
                 "type": "number",
-                "value": 21
+                "value": 19
               },
               "y": {
                 "type": "number",
-                "value": 13
+                "value": 14
               },
               "direction": "",
               "fadeSpeed": "2"
@@ -994,10 +985,18 @@
         ]
       },
       "id": "a02a645f-d2ca-4757-941b-6de2f68459e8"
+    },
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "86b3f4a6-7d44-4c20-8949-17e5733af68d"
+      },
+      "id": "95c3e57b-d3ca-4ca5-824f-0205bf46fb0f"
     }
   ],
   "playerHit1Script": [],
   "playerHit2Script": [],
   "playerHit3Script": [],
-  "collisions": ""
+  "collisions": "",
+  "autoFadeEventCollapse": true
 }

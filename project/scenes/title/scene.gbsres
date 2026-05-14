@@ -20,6 +20,13 @@
   "y": 112,
   "script": [
     {
+      "command": "EVENT_MUSIC_PLAY",
+      "args": {
+        "musicId": "9d14340c-b7f4-4c42-a7cd-1dc470376da7"
+      },
+      "id": "b41e73c1-b375-41c5-85fb-296e292d4b04"
+    },
+    {
       "command": "EVENT_ACTOR_DEACTIVATE",
       "args": {
         "actorId": "$self$"

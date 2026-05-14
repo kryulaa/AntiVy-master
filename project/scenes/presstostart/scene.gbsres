@@ -10,9 +10,11 @@
   "type": "TOPDOWN",
   "colorModeOverride": "none",
   "paletteIds": [
-    "default-bg-1"
+    "dmg"
   ],
-  "spritePaletteIds": [],
+  "spritePaletteIds": [
+    "dmg"
+  ],
   "collisions": "",
   "autoFadeSpeed": 1,
   "symbol": "scene_9",
@@ -34,6 +36,19 @@
         ]
       },
       "id": "8043eab5-b042-4469-af6e-17a151b011da"
+    },
+    {
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "2bb70954-96ec-4d6c-85dc-91717d827ece",
+        "priority": "medium",
+        "pitch": 4,
+        "frequency": 200,
+        "duration": 0.5,
+        "wait": false,
+        "effect": 9
+      },
+      "id": "169a6c77-3554-4c34-88a6-cb6f2a38f021"
     },
     {
       "command": "EVENT_SWITCH_SCENE",

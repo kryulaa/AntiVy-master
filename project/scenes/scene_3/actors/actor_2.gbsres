@@ -20,7 +20,7 @@
     {
       "command": "EVENT_SWITCH_SCENE",
       "args": {
-        "sceneId": "da665eb0-ab5d-47f7-9270-1c728a44554f",
+        "sceneId": "9552f415-67a1-4b9b-9a89-b734f7ae7175",
         "x": {
           "type": "number",
           "value": 10

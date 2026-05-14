@@ -66,6 +66,20 @@
       "id": "ffa7a61e-865b-4a76-a5c4-9dd78dfa14cf"
     },
     {
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "2bb70954-96ec-4d6c-85dc-91717d827ece",
+        "priority": "medium",
+        "pitch": 8,
+        "frequency": 200,
+        "duration": 0.5,
+        "wait": true,
+        "effect": 14,
+        "__collapse": true
+      },
+      "id": "204421cc-4aaf-4a1d-a2bf-f84dbda9fd19"
+    },
+    {
       "command": "EVENT_TEXT_DRAW",
       "args": {
         "text": "System: Correct. \nThis will prepare you \nfor virus encounters.\n",
@@ -90,6 +104,20 @@
       "id": "5de374b8-7264-4bbd-8a3a-f7a98e17e541"
     },
     {
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "2bb70954-96ec-4d6c-85dc-91717d827ece",
+        "priority": "medium",
+        "pitch": 8,
+        "frequency": 200,
+        "duration": 0.5,
+        "wait": true,
+        "effect": 36,
+        "__collapse": false
+      },
+      "id": "6babb416-18c0-475f-9866-0e61dc851f8e"
+    },
+    {
       "command": "EVENT_SWITCH_SCENE",
       "args": {
         "sceneId": "4b4313df-3eb3-40e2-9eeb-3556db6779cb",
@@ -99,7 +127,7 @@
         },
         "y": {
           "type": "number",
-          "value": 8
+          "value": 9
         },
         "direction": "",
         "fadeSpeed": "2"

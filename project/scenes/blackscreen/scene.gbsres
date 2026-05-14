@@ -20,6 +20,11 @@
   "y": 112,
   "script": [
     {
+      "command": "EVENT_MUSIC_STOP",
+      "args": {},
+      "id": "7d521019-76bd-41fa-b367-be80bd347705"
+    },
+    {
       "command": "EVENT_ACTOR_DEACTIVATE",
       "args": {
         "actorId": "$self$"
@@ -53,6 +58,20 @@
       "id": "0759d197-07a0-4bc4-8b47-7fc5ff7c1886"
     },
     {
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "2bb70954-96ec-4d6c-85dc-91717d827ece",
+        "priority": "medium",
+        "pitch": 4,
+        "frequency": 200,
+        "duration": 0.5,
+        "wait": true,
+        "effect": 28,
+        "__collapse": false
+      },
+      "id": "6e200264-5c3b-4d6e-9275-24184395af72"
+    },
+    {
       "command": "EVENT_WAIT",
       "args": {
         "time": {
@@ -79,6 +98,20 @@
       "id": "9d8bf110-ab5d-4e46-9882-d314692174d8"
     },
     {
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "2bb70954-96ec-4d6c-85dc-91717d827ece",
+        "priority": "medium",
+        "pitch": 4,
+        "frequency": 200,
+        "duration": 0.5,
+        "wait": true,
+        "effect": 28,
+        "__collapse": false
+      },
+      "id": "cbdb36bc-bfcb-4ea5-bfcd-c9c589f3422e"
+    },
+    {
       "command": "EVENT_WAIT",
       "args": {
         "time": {
@@ -92,6 +125,20 @@
         "__collapse": true
       },
       "id": "42d07bd2-9212-48ad-9bac-5cb7025a06af"
+    },
+    {
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "2bb70954-96ec-4d6c-85dc-91717d827ece",
+        "priority": "medium",
+        "pitch": 4,
+        "frequency": 200,
+        "duration": 0.5,
+        "wait": true,
+        "effect": 28,
+        "__collapse": false
+      },
+      "id": "b2ba12d2-c13d-4f91-9935-c82c9d81446e"
     },
     {
       "command": "EVENT_TEXT_DRAW",
@@ -118,6 +165,20 @@
         "__collapse": true
       },
       "id": "3735d74d-717c-4984-89fc-968d8d72d0c2"
+    },
+    {
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "2bb70954-96ec-4d6c-85dc-91717d827ece",
+        "priority": "medium",
+        "pitch": 4,
+        "frequency": 200,
+        "duration": 0.5,
+        "wait": true,
+        "effect": 28,
+        "__collapse": false
+      },
+      "id": "fa93b004-9b21-4d74-9790-eca9484255f5"
     },
     {
       "command": "EVENT_TEXT_DRAW",

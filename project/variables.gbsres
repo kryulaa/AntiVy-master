@@ -112,9 +112,19 @@
       "symbol": "var_target4"
     },
     {
+      "id": "22",
+      "name": "Target5",
+      "symbol": "var_target5"
+    },
+    {
       "id": "23",
       "name": "CurrentTarget",
       "symbol": "var_currenttarget"
+    },
+    {
+      "id": "24",
+      "name": "Pressed",
+      "symbol": "var_pressed"
     },
     {
       "id": "172e3b17-e33a-4c35-9fc0-447d46165101__L0",
@@ -137,14 +147,19 @@
       "symbol": "var_local_2"
     },
     {
-      "id": "22",
-      "name": "Target5",
-      "symbol": "var_target5"
+      "id": "9552f415-67a1-4b9b-9a89-b734f7ae7175__L0",
+      "name": "Local 0",
+      "symbol": "var_local_3"
     },
     {
-      "id": "24",
-      "name": "Pressed",
-      "symbol": "var_pressed"
+      "id": "25",
+      "name": "Timer",
+      "symbol": "var_timer"
+    },
+    {
+      "id": "33",
+      "name": "PacketRecoveryDone",
+      "symbol": "var_packetrecoverydone"
     }
   ],
   "constants": []

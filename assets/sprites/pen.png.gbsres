@@ -1,0 +1,102 @@
+{
+  "_resourceType": "sprite",
+  "id": "86e293dd-e67a-47f0-8ca6-a341c60caef5",
+  "name": "pen",
+  "symbol": "sprite_pen",
+  "states": [
+    {
+      "id": "914216d6-1e69-4243-83b1-a71da3456651",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "052bd04a-d831-4402-918a-8065b6546a07",
+          "frames": [
+            {
+              "id": "44394819-1dc1-4b89-95c5-5a9a219d34f1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b7f5a96d-2ca6-4c51-b8d9-a08cbddf2f8b",
+          "frames": [
+            {
+              "id": "a4bf27ca-dc53-47b2-9b21-39b7ac69eec3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "67e8f706-a724-4fa6-8c2c-f5752604d9cc",
+          "frames": [
+            {
+              "id": "90690532-3848-48b2-900a-2bb4d825e739",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "257acfa5-4e9f-481a-b332-ad1084459eca",
+          "frames": [
+            {
+              "id": "059b45c5-831a-43e5-934b-3f4539bc2a97",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f25337a1-96e1-4fe5-b932-fe322b8237ce",
+          "frames": [
+            {
+              "id": "b59b1c53-55ab-4ab7-b7c1-923885b85b09",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e72a35c3-64ca-4070-937d-a54a02c27796",
+          "frames": [
+            {
+              "id": "a08583ab-a4f7-4a33-ac9c-ce47efcbe7f2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b01283ba-4282-48dd-a195-3483bf857782",
+          "frames": [
+            {
+              "id": "d8a40b1c-676c-4de4-946c-6e2871925cf7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6a4592dd-da6e-45cc-9825-1cab0fd4b3a7",
+          "frames": [
+            {
+              "id": "9ec88927-4b17-4e27-b987-4e494524f220",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "pen.png",
+  "width": 1920,
+  "height": 1080,
+  "checksum": "7af931d20b21133c0c9a669f5886a12d3b510d62"
+}

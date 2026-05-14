@@ -1,0 +1,9 @@
+{
+  "_resourceType": "music",
+  "id": "27460cfb-1170-43c5-a7fb-205de6488ddc",
+  "name": "song_template",
+  "symbol": "song_song_template",
+  "settings": {},
+  "filename": "song_template.uge",
+  "type": "uge"
+}

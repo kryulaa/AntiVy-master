@@ -1,0 +1,11 @@
+{
+  "_resourceType": "music",
+  "id": "9d13b5d1-7710-4f02-8efc-45d0abd718cd",
+  "name": "ReClaimed DX",
+  "symbol": "song_reclaimed_dx",
+  "settings": {
+    "disableSpeedConversion": false
+  },
+  "filename": "ReClaimed DX.mod",
+  "type": "mod"
+}
